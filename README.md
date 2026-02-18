@@ -1,2 +1,3 @@
-# first-repo-.demo
-this is my first git repository
+# first-repo-demo
+This is my first git repository
+
